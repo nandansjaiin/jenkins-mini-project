@@ -700,7 +700,7 @@ This hands-on project provides a foundation for understanding Jenkins and implem
 
 **Difficulty Level:** Beginner
 
-**Author:** Your Name
+**Author:** Nandan Jain
 
 **Repository:** https://github.com/nandansjaiin/jenkins-mini-project
 
