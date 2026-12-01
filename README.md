@@ -702,6 +702,6 @@ This hands-on project provides a foundation for understanding Jenkins and implem
 
 **Author:** Your Name
 
-**Repository:** https://github.com/YOUR_USERNAME/jenkins-mini-project
+**Repository:** https://github.com/nandansjaiin/jenkins-mini-project
 
 **Technologies:** Jenkins | Git | GitHub | Docker | Ubuntu | Nginx | HTML
